@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0B0D14;
+    color: #F5F3EF;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    letter-spacing: 0.01em;
+  }
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle gold-crimson ambient glow */
+.cyber-festive-bg {
+  background-color: #0B0D14;
+  background-image:
+    radial-gradient(ellipse 65% 45% at 15% 0%, rgba(217, 38, 56, 0.14), transparent 65%),
+    radial-gradient(ellipse 55% 45% at 85% 8%, rgba(245, 176, 65, 0.12), transparent 65%),
+    radial-gradient(ellipse 50% 40% at 50% 100%, rgba(217, 38, 56, 0.08), transparent 70%);
+}
+
+/* Glassmorphism surface */
+.glass-card {
+  background: rgba(255, 255, 255, 0.035);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(245, 176, 65, 0.18);
+}
+
+.glass-card-hover {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease, background-color 200ms ease;
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(245, 176, 65, 0.42);
+  background: rgba(255, 255, 255, 0.055);
+  transform: translateY(-2px);
+}
+
+/* Primary Flowing Gold Button */
+.btn-gold {
+  background: linear-gradient(135deg, #F5B041 0%, #E08E26 52%, #F7C66E 100%);
+  color: #0B0D14;
+  box-shadow: 0 8px 24px -6px rgba(245, 176, 65, 0.38);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), filter 180ms ease, box-shadow 180ms ease;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.07);
+  box-shadow: 0 10px 28px -4px rgba(245, 176, 65, 0.5);
+  transform: translateY(-1px);
+}
+
+.btn-gold:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* 3D Sphere Stage Animations */
+.sphere-scene {
+  perspective: 720px;
+}
+
+.sphere-rotator {
+  transform-style: preserve-3d;
+  animation: sphereOrbit 20s linear infinite;
+}
+
+.sphere-rotator.spinning-fast {
+  animation: sphereOrbitFast 0.9s linear infinite;
+}
+
+@keyframes sphereOrbit {
+  0% {
+    transform: rotateX(-12deg) rotateY(0deg);
+  }
+  100% {
+    transform: rotateX(-12deg) rotateY(360deg);
+  }
+}
+
+@keyframes sphereOrbitFast {
+  0% {
+    transform: rotateX(-18deg) rotateY(0deg) scale(1.05);
+  }
+  100% {
+    transform: rotateX(18deg) rotateY(360deg) scale(1.05);
+  }
+}
+
+/* Floating merit text animation */
+@keyframes floatUpMerit {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.85);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(0px) scale(1.04);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-76px) scale(0.96);
+  }
+}
+
+.animate-float-merit {
+  animation: floatUpMerit 1.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Wooden fish tap bounce */
+@keyframes fishHit {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(0.88, 1.08);
+  }
+  70% {
+    transform: scale(1.05, 0.96);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-fish-hit {
+  animation: fishHit 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Banknote flying upward */
+@keyframes billFly {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-110px) rotate(-9deg) scale(0.85);
+  }
+}
+
+.animate-bill-fly {
+  animation: billFly 420ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Confetti burst */
+@keyframes confettiBurst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.6);
+  }
+}
+
+.animate-confetti {
+  animation: confettiBurst 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Winner card pop */
+@keyframes winnerReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.75) translateY(16px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.03) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-winner-reveal {
+  animation: winnerReveal 420ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sphere-rotator,
+  .sphere-rotator.spinning-fast,
+  .animate-float-merit,
+  .animate-fish-hit,
+  .animate-bill-fly,
+  .animate-confetti,
+  .animate-winner-reveal {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

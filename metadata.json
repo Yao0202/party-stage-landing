@@ -1,0 +1,6 @@
+{
+  "name": "2026 互動舞台系統",
+  "description": "免下載 App！掃 QR Code 就能玩的 3D 星空抽獎與百人舞台互動系統，專為企業尾牙、春酒與大型婚禮打造。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
