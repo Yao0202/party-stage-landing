@@ -297,12 +297,12 @@ export function BookingModal({ isOpen, initialPlanId, onClose }: BookingModalPro
                     派對舞台｜即時互動遊戲（<strong className="font-mono-num">@490uiegi</strong>）
                   </span>
                   <a
-                    href="https://line.me/R/ti/p/@490uiegi"
+                    href={`https://line.me/R/oaMessage/@490uiegi/?${encodeURIComponent(summaryText)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="rounded-lg bg-emerald-500/20 px-2.5 py-1 font-semibold text-emerald-100 transition-colors hover:bg-emerald-500/35"
                   >
-                    點此開啟 LINE →
+                    自動帶入訊息並開啟 LINE →
                   </a>
                 </div>
               )}
