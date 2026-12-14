@@ -63,13 +63,13 @@ export function BookingModal({ isOpen, initialPlanId, onClose }: BookingModalPro
   };
 
   const summaryText = [
-    '【2026 互動舞台系統・正式場預約申請】',
+    '【派對舞台・正式場預約申請】',
     `預選方案：${selectedPlan.name} (${selectedPlan.price} ${selectedPlan.unit})`,
     `預計人數：${headcount} 人`,
     `活動日期：${eventDate}`,
     `公司 / 聯絡人：${contactName.trim()}`,
     `LINE ID / 電話：${contactInfo.trim()}`,
-    notes.trim() ? `補充需求：${notes.trim()}` : '補充需求：需要報價單 / 三聯式發票',
+    notes.trim() ? `補充需求：${notes.trim()}` : '補充需求：需要報價單（勞報單 / 發票另計）',
   ].join('\n');
 
   const handleCopyAndConnect = async () => {
@@ -113,7 +113,7 @@ export function BookingModal({ isOpen, initialPlanId, onClose }: BookingModalPro
         {!submitted ? (
           <>
             <div>
-              <p className="text-xs font-semibold text-[#F5B041]">2026 互動舞台系統・開通詢問</p>
+              <p className="text-xs font-semibold text-[#F5B041]">派對舞台｜即時互動系統・開通詢問</p>
               <h2 id="booking-modal-title" className="mt-1 text-2xl font-extrabold text-white">
                 預約開通正式場
               </h2>

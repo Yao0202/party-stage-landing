@@ -22,7 +22,7 @@ export function Navbar({ onOpenSandbox, onOpenBooking }: NavbarProps) {
             <Sparkles className="h-4 w-4 stroke-[2.4]" aria-hidden="true" />
           </span>
           <span className="text-base font-bold tracking-tight text-[#F5F3EF] sm:text-lg">
-            2026 互動舞台系統
+            派對舞台｜即時互動系統
           </span>
         </a>
 
