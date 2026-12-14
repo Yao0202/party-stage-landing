@@ -99,6 +99,10 @@ export function PricingSection({ onOpenSandbox, onOpenBooking }: PricingSectionP
             );
           })}
         </div>
+
+        <p className="mt-6 text-center text-xs text-neutral-400">
+          ※ 以上為未稅方案價（可配合個人勞務報酬單）；如需開立三聯式發票另計。
+        </p>
       </div>
     </section>
   );

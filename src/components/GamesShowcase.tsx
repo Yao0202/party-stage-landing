@@ -233,7 +233,7 @@ function StageVisualPreview({ moduleId }: { moduleId: string }) {
           </div>
 
           <div className="relative z-10 flex items-center justify-between text-[11px] text-neutral-300">
-            <span>支援 LINE 頭貼與年資條件篩選</span>
+            <span>支援自拍大頭貼與年資條件篩選</span>
             <span>一鍵匯出 Excel 核銷報表</span>
           </div>
         </div>

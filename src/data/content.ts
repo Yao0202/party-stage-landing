@@ -69,7 +69,7 @@ export const HIGHLIGHTS: HighlightItem[] = [
     title: '一鍵報到連動 3D 抽獎',
     painPoint: '傳統紙本摸彩箱耗時核對、名單漏登，抽到離職或未到場員工全場冷場。',
     solution:
-      '支援 LINE 頭貼自動帶入，名單匯入即刻生成 3D 旋轉球體，支援年資過濾與「未到場一鍵作廢補抽」，財務核銷報表即刻匯出。',
+      '支援報到自拍／上傳大頭貼，名單匯入即刻生成 3D 旋轉球體，支援年資過濾與「未到場一鍵作廢補抽」，財務核銷報表即刻匯出。',
     metric: '5 分鐘完成名單建置',
   },
   {
@@ -177,7 +177,7 @@ export const GAME_MODULES: GameModule[] = [
     categoryLabel: '運氣與3D抽獎',
     playerMode: '尾牙最高潮視覺壓軸',
     interaction: '支援主持人平板遙控開獎、依年資篩選名單、以及未到場一鍵作廢補抽。',
-    stageVisual: '斐波那契球面均勻分布員工 LINE 頭貼卡片，支援單抽電影級特寫、10 人連抽網格排版與財務核銷報表匯出。',
+    stageVisual: '斐波那契球面均勻分布員工自拍大頭貼卡片，支援單抽電影級特寫、10 人連抽網格排版與財務核銷報表匯出。',
     simulatorTab: 'lottery',
     featured: true,
   },
@@ -229,7 +229,7 @@ export const PRICING_TIERS: PricingTier[] = [
     features: [
       '同時在線上限 300 人（可擴充至 500 人）',
       '全功能開放 ＋ 自訂企業 Logo 與舞台主視覺',
-      'LINE 頭貼自動抓取與報到牆串接',
+      '員工報到自拍大頭貼與大螢幕報到牆串接',
       '專屬技術顧問活動當日線上即時待命',
       '獨立高併發伺服器節點保障 150ms 同步',
     ],
