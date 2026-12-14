@@ -129,9 +129,17 @@ export default function App() {
       <footer className="border-t border-white/10 bg-[#080A10] py-10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 text-sm text-neutral-400 sm:flex-row sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-1 sm:items-start">
-            <span className="font-bold text-[#F5F3EF]">2026 互動舞台系統</span>
+            <span className="font-bold text-[#F5F3EF]">派對舞台｜即時互動系統</span>
             <span className="text-xs text-neutral-500">
-              支援台灣三聯式電子發票開立・官方 LINE：@stage2026
+              可配合個人勞報單（發票另計）・官方 LINE：
+              <a
+                href="https://line.me/R/ti/p/@490uiegi"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-neutral-300 underline decoration-amber-500/40 underline-offset-2 transition-colors hover:text-[#F5B041]"
+              >
+                @490uiegi
+              </a>
             </span>
           </div>
 
@@ -148,7 +156,7 @@ export default function App() {
           </nav>
 
           <p className="text-xs text-neutral-500">
-            © 2026 互動舞台系統. All rights reserved.
+            © 2026 派對舞台｜即時互動系統. All rights reserved.
           </p>
         </div>
       </footer>
